@@ -24,28 +24,6 @@ The weighted approach lets the model prioritize profitability while still reward
 
 ---
 
-## 🗂️ Repository Structure
-
-```
-ride-hailing-optimization/
-│
-├── data/
-│   └── README_data.md          # Data source info (raw data not included due to size)
-│
-├── code/
-│   └── prescriptive_analytics.ipynb   # Full model code and analysis
-│
-├── slides/
-│   └── slides.pdf              # Presentation slides
-│
-├── report/
-│   └── project_report.pdf      # Full written report
-│
-└── README.md
-```
-
----
-
 ## 📊 Data
 
 ### Sources
